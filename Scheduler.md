@@ -4,7 +4,7 @@ The `run` block provides you with the `TaskManager` parameter, allowing you to m
 
 The custom `task` function is available under `SchedulerManager.task`.
 
-#### Tasks are automatically ran.
+**Tasks are automatically ran upon building.**
 
 ### Example Server-wide Task
 
