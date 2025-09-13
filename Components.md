@@ -21,7 +21,7 @@ Inside a `text()` block, you have access to the properties:
 - copyToClipboard(String)
 - showDialog(DialogLike)
 
-#### Text blocks cannot be chained within one another.
+**Text blocks cannot be chained within one another.**
 
 ### Component Example
 
