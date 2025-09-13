@@ -20,7 +20,7 @@ val arg = argument<Boolean>("arg")
 val arg = argument<UUID>("arg")
 ```
 
-Each argument function returns a Minestom `ArgumentBuilder` so existing snytax is the same, such as tab completion and default values.
+Each argument function returns a Minestom `ArgumentBuilder` so existing syntax is the same, such as tab completion and default values.
 
 ### Gamemode Command (Enum Example)
 
